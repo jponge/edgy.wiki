@@ -6,7 +6,7 @@ Theme: focus on the programmatic API and common patterns for a edge service to p
 
 - [ ] Handle regexp-based + parameter-based routings (and inject the named captures in UriTemplate)
 - [ ] Make sure query parameters are propagated
-- [ ] Add more request and response transformers
+- [ ] Add more request and response transformers (including the tricky case of body transformers)
 - [ ] Handle and test HTTPS origins
 - [ ] Handle dynamic origin selectors (e.g., `stork://` URLs), and 
 - [ ] Add a few fault-tolerance request transformers (e.g., circuit breaker, in-memory rate limiter)
