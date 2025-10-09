@@ -10,6 +10,7 @@ Theme: focus on the programmatic API and common patterns for a edge service to p
 - [ ] Handle and test HTTPS origins
 - [ ] Handle dynamic origin selectors (e.g., `stork://` URLs), and 
 - [ ] Add a few fault-tolerance request transformers (e.g., circuit breaker, in-memory rate limiter)
+- [ ] Add a content length capping for requests and responses
 
 ## Iteration 2
 
