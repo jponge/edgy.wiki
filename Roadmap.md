@@ -24,6 +24,7 @@ Theme: is this going in the right direction?
 
 Theme: expose a configuration-based model (recommendation: users should use YAML Quarkus config, not properties...)
 
+- [ ] Explore observability / metrics for that extension
 - [ ] Implement `DynamicRoutingConfigurationProvider` (the processor logic is already in place to inject only if needed, and `EdgyRoutes` is runtime configuration)
 - [ ] Define transformer and predicate factories with a CDI name so they can be config-referenced (e.g., use a `remove-header` request transformer, etc) and `DynamicRoutingConfigurationProvider` can be injected all of them. Maybe use a stereotype annotation for such factories?
 
